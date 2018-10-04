@@ -1,1 +1,1 @@
-![Process](C:\Users\Damian.Petroff\Documents\hearc\3\TechnologieInteraction\mobile\Healthier\process.png
+![Process](https://github.com/damianpetroff/Healthier/blob/master/project_design/process.png)
