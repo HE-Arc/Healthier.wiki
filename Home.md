@@ -1,5 +1,15 @@
 # Healthier
-Healthier est une application Android destinée à donner des informations pertinentes provenant d'un appareil sans fil tel qu'un bracelet. Les informations collectées sont calculées afin de fournir des résultats statistiques et un moyen d’améliorer votre style de vie.
+Healthier is an Android application meant to give relevant information coming from a wireless device such as a wristlet. The collected information is computed in order to give statistical results and a way to improve your lifestyle.
+
+## Project objectives
+Le but du projet est de fournir une application fonctionnelle et ergonomique, interagissant avec du matériel sans fil externe. Les points principaux du développement de cette application vont être :
+The goal of the project is to supply an functionnal and user-friendly application, interacting with an external wireless device. The main nodes of the developement will be :
+* Test application design (0 comfort), in order to be able to test basic functionnalities and modules merging ;
+* Bluetooth communication with the external device ;
+* Retrieving important information (heartbeat, distance traveled, step counter, etc.) ;
+* Data processing & storage ;
+* Data displaying ;
+* User-friendliness and interactions.
 
 ### Design
 Procedural approach of the application : [Process](https://github.com/damianpetroff/Healthier/wiki/Process)
