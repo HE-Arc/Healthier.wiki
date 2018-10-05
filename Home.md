@@ -21,7 +21,7 @@ Procedural approach of the application : [Process](https://github.com/damianpetr
 
 *Nice to have*
 * Pairing protocol (NFC)
-#### Traitement et stockage
+#### Processing and storage
 *Must have*
 * Data parsing in order to create statistics
 * Light storage with fast access
