@@ -10,5 +10,31 @@ The goal of the project is to supply an functionnal and user-friendly applicatio
 * Data displaying ;
 * User-friendliness and interactions.
 
-### Design
+## Process
 Procedural approach of the application : [Process](https://github.com/damianpetroff/Healthier/wiki/Process)
+
+## Specifications
+#### Communication
+*Must have*
+* Wireless communication protocol (Bluetooth)
+* Data integrity assurance
+
+*Nice to have*
+* Pairing protocol (NFC)
+#### Traitement et stockage
+*Must have*
+* Data parsing in order to create statistics
+* Light storage with fast access
+* Relevent data plots
+
+*Nice to have*
+* Could access
+#### Interface
+*Must have*
+* Qualitative and relevant representation of data
+Présentation qualitative et pertinente des données
+* 3 clicks rule
+* Usability
+
+*Nice to have*
+* Geolocalisation (path tracing)
