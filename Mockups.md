@@ -1,8 +1,6 @@
 # Mockups
 #### Loading
-![ Healthier/project_design/mu/MU_About.png
-]( Healthier/project_design/mu/MU_About.png 
-)
+![]( Healthier/project_design/mu/MU_About.png)
 #### Log in
 #### Sign up
 #### Home
