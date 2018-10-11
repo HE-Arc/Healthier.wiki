@@ -1,5 +1,4 @@
 # Mockups
-<center>
 #### Loading
 ![Loading](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_Loading.png)
 #### Log in
@@ -21,4 +20,4 @@
 #### Settings - About
 ![Settings - About](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_About.png)
 #### Settings - Delete account
-![Settings - Delete account](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_DeleteAccount.png)
+![Settings - Delete account](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_EditAccount.png)
