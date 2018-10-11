@@ -2,3 +2,4 @@
 * Objectifs priorisés
 * UI mock ups
 * Use cases
+* Issues on GitHub
