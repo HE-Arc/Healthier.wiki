@@ -1,4 +1,5 @@
 # Mockups
+<center>
 #### Loading
 ![Loading](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_Loading.png)
 #### Log in
