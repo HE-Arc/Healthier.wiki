@@ -16,7 +16,7 @@
 #### Settings
 ![Settings](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_Settings.png)
 #### Settings - Units of measurement
-![Settings - Units of measurement](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_About.png)
+![Settings - Units of measurement](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_UnitsOfmeasurements.png)
 #### Settings - About
 ![Settings - About](https://github.com/damianpetroff/Healthier/blob/master/project_design/mu/MU_About.png)
 #### Settings - Delete account
