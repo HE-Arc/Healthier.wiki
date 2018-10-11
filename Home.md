@@ -28,7 +28,7 @@ Procedural approach of the application : [Process](https://github.com/damianpetr
 * Relevent data plots
 
 *Nice to have*
-* Could access
+* Cloud access
 #### Interface
 *Must have*
 * Qualitative and relevant representation of data
