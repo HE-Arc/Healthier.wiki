@@ -36,4 +36,3 @@ Procedural approach of the application : [Process](https://github.com/damianpetr
 * Usability
 
 *Nice to have*
-* 
