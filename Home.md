@@ -20,7 +20,7 @@ Procedural approach of the application : [Process](https://github.com/damianpetr
 * Data integrity assurance
 
 *Nice to have*
-* 
+
 #### Processing and storage
 *Must have*
 * Data parsing in order to create statistics
